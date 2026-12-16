@@ -30,6 +30,7 @@ tr:nth-child(even) td{background:#f2f6fa}
 .aff a{color:#1f4e79;text-decoration:none;font-weight:bold}
 .note{font-size:.82rem;color:#666}
 @media(max-width:560px){th,td{padding:6px;font-size:.8rem}header h1{font-size:1.3rem}}
+.subject{border-radius:12px;padding:16px;margin:24px 0}.subject h2{margin-top:0;border:none;padding:0}.math{background:#eaf1f8;border:2px solid #1f4e79}.math h2{color:#1f4e79}.science{background:#eaf5ec;border:2px solid #2e7d32}.science h2{color:#2e7d32}.science .rounds a{color:#2e7d32;border-color:#bcd8c0}.science .rounds a:hover{background:#dcefe0}
 </style>
 </head>
 <body>
@@ -39,7 +40,7 @@ tr:nth-child(even) td{background:#f2f6fa}
 </header>
 <main>
 <p>問題はAIが作成しています。過去問（2014〜2026年度）から出題傾向を推測して作っています。</p>
-<h2>数学 模擬問題PDF</h2>
+<section class="subject math"><h2>数学 模擬問題PDF</h2>
 <ul class="rounds">
 <li><a href="math1.pdf">第1回<small>数学</small></a></li>
 <li><a href="math2.pdf">第2回<small>数学</small></a></li>
@@ -48,7 +49,7 @@ tr:nth-child(even) td{background:#f2f6fa}
 <li><a href="math5.pdf">第5回<small>数学</small></a></li>
 <li><a href="math6.pdf">第6回<small>数学</small></a></li>
 </ul>
-<h2>理科 模擬問題PDF</h2>
+</section><section class="subject science"><h2>理科 模擬問題PDF</h2>
 <ul class="rounds">
 <li><a href="science1.pdf">第1回<small>理科</small></a></li>
 <li><a href="science2.pdf">第2回<small>理科</small></a></li>
@@ -57,13 +58,13 @@ tr:nth-child(even) td{background:#f2f6fa}
 <li><a href="science5.pdf">第5回<small>理科</small></a></li>
 <li><a href="science6.pdf">第6回<small>理科</small></a></li>
 </ul>
-<div class="aff">
+</section><div class="aff">
 <a href="https://www.amazon.co.jp/dp/4814140827?tag=moushi0324-22" rel="nofollow sponsored"><img src="https://images-na.ssl-images-amazon.com/images/P/4814140827.09.LZZZZZZZ.jpg" alt="2027 大分県公立高校入試過去問題"><br>2027 大分県公立高校入試過去問題（Amazon）</a>
 <p class="note">※本ページにはAmazonアソシエイトのリンクが含まれます。</p>
 </div>
 <h2>2027年度の推測</h2>
 <p>過去問（2014〜2026年度）から推測した内容です。％は確信度です。</p>
-<h3>数学</h3>
+<section class="subject math"><h3>数学の推測</h3>
 <table>
 <tr><th>場所</th><th>出る推測</th><th>出ない推測</th></tr>
 <tr><td>第1問 小問集合</td><td>計算5題 90%／2次方程式 85%／関数の変域 75%／円周角 35%／立体 35%／等距離の作図 35%</td><td>確率の小問 80%／選択式 70%</td></tr>
@@ -73,7 +74,7 @@ tr:nth-child(even) td{background:#f2f6fa}
 <tr><td>第5問 空間図形</td><td>四角錐の切断 35%／三平方の定理を使う枝 75%</td><td>回転体の体積比 80%／影の長さ 80%／ねじれの位置 80%</td></tr>
 <tr><td>第6問 平面図形</td><td>相似の証明 70%／円と接線 30%／最後は面積 45%</td><td>合同の証明 80%／折り返し 75%／距離の和が最小になる点 90%</td></tr>
 </table>
-<h3>理科</h3>
+</section><section class="subject science"><h3>理科の推測</h3>
 <table>
 <tr><th>場所</th><th>出る推測</th><th>出ない推測</th></tr>
 <tr><td>第1問 小問集合</td><td>12小問各1点 50%／消化 20%／電磁誘導 20%／火山 25%／化学変化と質量 30%／密度・湿度・電力の計算 60%／化学反応式 60%</td><td>大問テーマとの重複 60%</td></tr>
@@ -84,6 +85,6 @@ tr:nth-child(even) td{background:#f2f6fa}
 <tr><td>全体</td><td>グラフ作成1題 65%／指定語句の理由記述3問 50%／学年配分は1年1題・2年1題・3年2題 60%</td><td>3年大問が3題そろうこと 85%</td></tr>
 </table>
 
-</main>
+</section></main>
 </body>
 </html>
